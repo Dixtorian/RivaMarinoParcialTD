@@ -1,0 +1,8 @@
+Mongo.db
+Este se crea con un código en el backend
+
+PostgreSQL
+Create database db_producto
+
+MySQL
+Create database db_operacion

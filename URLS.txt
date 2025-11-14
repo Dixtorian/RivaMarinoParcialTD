@@ -1,0 +1,3 @@
+Ms USUARIO - http://localhost:85/api/Login
+Ms PRODUCTO - http://localhost:86/api/ActualizarPrecio
+Ms OPERACION - http://localhost:87/api/Registrar
